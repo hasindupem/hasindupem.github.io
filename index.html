@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hasindu Himal Pemathilaka | Electrical Engineer</title>
+<meta name="description" content="I’m Hasindu, an electrical engineer from Galle, Sri Lanka, studying energy systems at the University of Alberta. Explore my research, engineering projects and teaching experience.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+<header><div class="wrap">
+<a class="signature" href="#home">Hasindu<span>.</span></a>
+<nav aria-label="Main"><a href="#home" aria-current="location">Home</a><a href="#about">About me</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" aria-label="Introduction">
+<div class="wrap">
+<div>
+<p class="hello">Hi, I’m</p>
+<h1>Hasindu Himal<br>Pemathilaka</h1>
+<p class="role">Electrical Engineer</p>
+<p class="intro">I’m a master’s student at the University of Alberta studying how power grids can handle sudden changes in electricity demand.</p>
+<div class="links">
+<a href="mailto:pemathil@ualberta.ca" aria-label="Email Hasindu"><svg viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+<a href="https://www.linkedin.com/in/hasindu-pemathilaka/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6M10 9v10h3v-5.5c0-2.8 4-3 4 0V19h3v-6c0-5-5-5-7-2.6V9z"/></svg></a>
+<a href="https://github.com/hasindupem" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .7A11.5 11.5 0 0 0 8.36 23.1c.58.1.79-.25.79-.55v-2.14c-3.2.7-3.88-1.35-3.88-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.95.1-.75.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.13c0 .3.22.66.79.55A11.5 11.5 0 0 0 12 .7"/></svg></a>
+</div></div>
+<div class="portrait"><img src="graduation-portrait.webp" width="1266" height="1900" alt="Hasindu in his graduation gown at the University of Moratuwa"></div>
+</div></section>
+<section id="about"><div class="wrap split">
+<figure><img src="graduation-stage.webp" loading="lazy" width="1179" height="696" alt="Receiving my degree on stage"><figcaption>Graduation day, University of Moratuwa · 2025</figcaption></figure>
+<div><h2>About me</h2>
+<p>I grew up in Galle, on the southern coast of Sri Lanka. I studied electrical engineering at the University of Moratuwa and stayed on after graduation to teach in the same department.</p>
+<p>These days I live in Edmonton, Canada. One question I’ve been working on is whether we can predict a jump in an AI server’s power demand half a second before it happens. That small head start could help a battery respond in time.</p>
+<p>Outside engineering, I’ve sung in the Richmond College choir, volunteered as a maths tutor through Ganitha Saviya and helped plant mangroves in Sri Lanka.</p></div>
+</div></section>
+<section id="projects" class="wrap"><h2>Projects</h2>
+<details open><summary>Lightning protection for complex buildings</summary>
+<p>Where should you put lightning rods on a building with several roof levels? For my final-year project, I built a 3D tool that rolls a virtual sphere over the building to find exposed surfaces. I then used binary integer programming to choose where to place air terminals and conductors.</p>
+<p>The project won the Power and Energy track at IEEE Sri Lanka’s 2025 FYP Arena.</p>
+<p><a href="https://doi.org/10.1109/SIPDA68639.2025.11296680">A 3D Geometric Approach to Optimizing External Lightning Protection Systems</a><br>SIPDA 2025, Thessaloniki, Greece</p></details>
+<details><summary>Forecasting power demand in AI training nodes</summary><p>I compared forecasting models using GPU power readings logged every 20 milliseconds. One complication was that the readings appeared to average power over about a second. That can make a sudden change look gradual, so I looked at how well each model caught rises and drops separately.</p></details>
+<details><summary>Modelling a university microgrid</summary><p>I modelled a campus power system in PSCAD with solar panels, a diesel generator and battery storage. I studied how the sources shared the load with and without a grid connection, then checked the islanded simulation against measurements from the microgrid.</p></details>
+<details><summary>Classifying power system faults</summary><p>I used voltage and current signals to identify different types of faults. In Python, I extracted features from the signals and trained a support vector machine with a radial basis function kernel.</p></details>
+</section>
+<section id="experience"><div class="wrap split"><h2>Experience<br> &amp; education</h2>
+<div>
+<article><span>2026 – present</span><h3>University of Alberta</h3>MSc in Electrical and Computer Engineering, Energy Systems</article>
+<article><span>2025 – 2026</span><h3>University of Moratuwa</h3>Temporary instructor, then contract lecturer. I taught power systems, power electronics, electrical machines and drives, and automation.</article>
+<article><span>2020 – 2025</span><h3>University of Moratuwa</h3>BSc in Electrical Engineering, First Class Honours. GPA 3.71/4.00. Dean’s List in semesters 4 and 8.</article>
+<article><span>2023 – 2024</span><h3>Engineering internships</h3>I worked with Ceylon Electricity Board, Lanka Electricity Company and Lakdhanavi on power generation, grid operations and maintenance.</article>
+</div></div></section>
+</main>
+<footer id="contact" class="wrap"><h2>Get in touch</h2>
+<p>If you’re working on microgrids or data centre power, I’d love to hear what you’re building.</p>
+<a href="mailto:pemathil@ualberta.ca">pemathil@ualberta.ca</a>
+<div class="bottom"><a href="https://www.linkedin.com/in/hasindu-pemathilaka/">LinkedIn</a><a href="https://www.instagram.com/_.ph.himal._/">Instagram</a><a href="https://www.facebook.com/hasindu.pemathilaka">Facebook</a><a href="#home">Back to top</a></div></footer>
+<script>
+const links = [...document.querySelectorAll('nav a')];
+function highlight(){
+ let active = links.filter(a => document.querySelector(a.hash).getBoundingClientRect().top <= innerHeight*.35).pop();
+ if (scrollY+innerHeight >= document.documentElement.scrollHeight-3) active=links.at(-1);
+ links.forEach(a=>a===active?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',highlight,{passive:true});highlight()
+</script>
+</body></html>

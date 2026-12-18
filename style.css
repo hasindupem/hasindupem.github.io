@@ -1,0 +1,82 @@
+@font-face{font-family:DM;src:url(dm-sans/DMSans_400Regular.ttf)}
+@font-face{font-family:DM;src:url(dm-sans/DMSans_700Bold.ttf);font-weight:700}
+@font-face{font-family:Hand;src:url(caveat/Caveat_700Bold.ttf);font-weight:700}
+*{box-sizing:border-box}
+:root{--blue:#175dcc;--ink:#122338;--light:#f2f7fc;scroll-padding-top:5rem}
+body{margin:0;color:#445567;font:1.125rem/1.65 DM,Arial,sans-serif}
+.wrap{width:min(84%,1120px);margin:auto}
+header{position:sticky;top:0;background:white;z-index:4}
+header .wrap,nav,.links,.bottom{display:flex;align-items:center}
+header .wrap{justify-content:space-between;height:5.6rem}
+a,span,.hello,.role{color:var(--blue)}
+a{text-underline-offset:5px}
+a:hover{color:#0a448a}
+.signature{font:700 2.48rem Hand;transform:rotate(-5deg);letter-spacing:-.045em}
+nav{gap:clamp(20px,3vw,48px);font-size:1.02rem}
+header a,.links a,.bottom a{color:var(--ink);text-decoration:none}
+nav a[aria-current],nav a:hover,.links a:hover,.bottom a:hover{color:var(--blue)}
+nav a[aria-current]{box-shadow:0 2px var(--blue)}
+.hero{background:url(grid.svg) center bottom/min(100%,1750px) auto no-repeat}
+.hero .wrap,.split{display:grid;align-items:center;grid-template-columns:52% 48%}
+.hero .wrap{padding:clamp(48px,5vw,90px) 0 clamp(110px,12vw,215px)}
+.hello{font:700 2.45rem Hand;margin:0 0 .45rem}
+h1,h2,h3,summary{color:var(--ink);margin:0;line-height:1.08}
+h1{font-size:clamp(3rem,5.75vw,5rem);letter-spacing:-.055em;line-height:1.01}
+.role{font-size:clamp(1.4rem,2vw,1.8rem);font-weight:700;letter-spacing:-.03em;margin:1.1rem 0 .65rem}
+.intro{max-width:26em;margin:0;font-size:1.17rem}
+.links{gap:1.45rem;margin-top:1.65rem}
+.links a{display:grid;place-items:center;height:34px}
+svg{width:26px}
+svg:first-child:not([fill]){fill:none;stroke:currentColor;stroke-width:1.8}
+.portrait{position:relative;width:83%;margin:auto;isolation:isolate}
+img{display:block;width:100%;height:auto}
+.portrait img{aspect-ratio:1;object-fit:cover;object-position:50% 16%;border-radius:50%}
+.portrait:before{content:'';position:absolute;inset:-2% -3% 0 2%;border:2px solid #4985db;border-radius:50%;z-index:-1}
+#about,#experience{background:var(--light)}
+.split{grid-template-columns:40% 52%;gap:8%}
+#about,#experience,#projects,footer{padding-block:clamp(4rem,6vw,7rem)}
+figure{margin:0}
+figure img{border-radius:5px}
+figcaption{margin-top:.7rem;font-size:.94rem}
+h2{font-size:clamp(2.3rem,3.5vw,3.4rem);letter-spacing:-.045em;margin-bottom:2rem}
+p:last-child{margin-bottom:0}
+details,article{border-top:1px solid #c6d6e4;padding:1.55rem 0}
+details:last-child{border-bottom:1px solid #c6d6e4}
+summary,h3{font-size:clamp(1.2rem,1.8vw,1.55rem);letter-spacing:-.025em;line-height:1.32;font-weight:700}
+summary{display:flex;justify-content:space-between;gap:1rem;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--blue)}
+details[open] summary:after{content:'−'}
+summary:hover{color:var(--blue)}
+details p{max-width:47em}
+#experience .split{align-items:start}
+article:first-child{border:none;padding-top:0}
+article span{font-size:1rem}
+h3{margin:.3rem 0}
+.bottom{margin-top:4rem;padding-top:1.5rem;border-top:1px solid #ccd9e8;gap:1.5rem;font-size:1rem;flex-wrap:wrap}
+.bottom a:last-child{margin-left:auto}
+@media(max-width:950px){
+.wrap{width:90%}.intro{font-size:1.05rem}.hero .wrap{grid-template-columns:55% 45%}
+}
+@media(max-width:760px){
+:root{scroll-padding-top:7rem}
+header .wrap{height:auto;flex-direction:column;padding:.4rem 0 .8rem;gap:.5rem}
+.signature{font-size:2rem}
+nav{width:100%;justify-content:space-between;gap:0;font-size:clamp(.8rem,3.6vw,1rem)}
+.hero .wrap,.split{grid-template-columns:1fr;gap:2rem}
+.hero .wrap{text-align:center;padding:2.1rem 0 5rem}
+.portrait{width:min(64%,275px);grid-row:1}
+.hero{background-size:155% auto;background-position:85% bottom}
+.hello{font-size:1.9rem}
+h1{font-size:clamp(2.5rem,11vw,3.6rem)}
+.role{margin:.7rem 0 .4rem}
+.intro{margin:auto}
+.links{justify-content:center;margin-top:1rem}
+figure{grid-row:2}
+body{font-size:1.05rem}
+h2{margin-bottom:1.25rem}
+#experience h2{margin:0}
+.bottom{gap:1rem;font-size:.925rem}
+}
+@media(max-width:390px){nav{flex-wrap:wrap;gap:.35rem;justify-content:center}.bottom a:last-child{margin:0}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
